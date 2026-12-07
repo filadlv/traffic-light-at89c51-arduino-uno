@@ -55,6 +55,3 @@ Di versi assembly, delay 5 ms dibikin pakai Timer0 mode 1. Hitungannya 65536 - 5
 
 Di versi Arduino patokannya `millis()`, jadi tiap detik tetap mendekati 1 detik walaupun waktu refresh-nya bergeser sedikit.
 
----
-
-Filadelvia
